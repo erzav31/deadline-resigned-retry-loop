@@ -1,0 +1,1 @@
+{"description":"The Missing Deadline Excuse-Off entry: one sentence, 28 words, an AI coding agent's excuse for missing a deadline.","license":"MIT","main":"main.ts","name":"deadline-resigned-retry-loop","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
